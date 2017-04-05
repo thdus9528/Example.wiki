@@ -1,4 +1,4 @@
-[new](https://github.com/thdus9528/Example.wiki.git)# Welcome to the Example wiki!
+# Welcome to the Example wiki![new](https://github.com/thdus9528/Example.wiki.git)
 
 ## Introduction
 
